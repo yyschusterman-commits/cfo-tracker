@@ -552,13 +552,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-17 22:33 ET",
-   "for_day": "2026-11-17",
-   "new": 4,
-   "provisional": 0,
-   "errors": []
-  },
-  {
    "at": "2026-11-18 07:15 ET",
    "for_day": "2026-11-18",
    "new": 0,
@@ -972,9 +965,16 @@
    "new": 0,
    "provisional": 2,
    "errors": []
+  },
+  {
+   "at": "2026-12-01 17:41 ET",
+   "for_day": "2026-12-01",
+   "new": 0,
+   "provisional": 3,
+   "errors": []
   }
  ],
- "updated": "2026-12-01 16:57 ET",
+ "updated": "2026-12-01 17:41 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -1400,6 +1400,17 @@
   ]
  },
  "pending_filings": [
+  {
+   "ticker": "BANC",
+   "company": "Banc of California, Inc.",
+   "filing_day": "2026-12-01",
+   "filing_time": "2026-12-01 17:40",
+   "insiders": "Kauder Joseph",
+   "value": 100030,
+   "insider_price": 24.76,
+   "status": "provisional",
+   "note": "Reported today; pending nightly review"
+  },
   {
    "ticker": "SRTA",
    "company": "Strata Critical Medical, Inc.",

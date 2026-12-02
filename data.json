@@ -1,6 +1,67 @@
 {
  "signals": [
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-01",
+   "filing_time": "2026-12-01 06:09",
+   "insiders": "Yang Donghao",
+   "value": 86230,
+   "insider_price": 0.1,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "SRTA",
+   "company": "Strata Critical Medical, Inc.",
+   "filing_day": "2026-12-01",
+   "filing_time": "2026-12-01 08:25",
+   "insiders": "Heyburn William A.",
+   "value": 99996,
+   "insider_price": 4.79,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.611,
+   "adv20": 6903758,
+   "mcap": 427842115,
+   "buy_pct_of_company": 0.0234,
+   "score": 72,
+   "limit": 4.9337
+  },
+  {
+   "ticker": "BHR",
+   "company": "Braemar Hotels & Resorts Inc.",
+   "filing_day": "2026-12-01",
+   "filing_time": "2026-12-01 16:30",
+   "insiders": "Coe Justin, Haiman Robert G., Stockton Richard J",
+   "value": 377814,
+   "insider_price": 3.4067,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.817,
+   "adv20": 936202,
+   "mcap": 233969833,
+   "buy_pct_of_company": 0.1615,
+   "score": 93,
+   "limit": 3.5089
+  },
+  {
+   "ticker": "BANC",
+   "company": "Banc of California, Inc.",
+   "filing_day": "2026-12-01",
+   "filing_time": "2026-12-01 17:40",
+   "insiders": "Kauder Joseph",
+   "value": 100030,
+   "insider_price": 24.76,
+   "status": "skipped",
+   "note": "score 16 under 33",
+   "vol60": 0.21,
+   "adv20": 33449798,
+   "mcap": 3923460563,
+   "buy_pct_of_company": 0.0025,
+   "score": 16
+  },
+  {
    "ticker": "CLW",
    "company": "Clearwater Paper Corp",
    "filing_day": "2026-11-30",
@@ -552,13 +613,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-18 13:00 ET",
-   "for_day": "2026-11-18",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
-  {
    "at": "2026-11-18 13:14 ET",
    "for_day": "2026-11-18",
    "new": 0,
@@ -972,9 +1026,16 @@
    "new": 0,
    "provisional": 3,
    "errors": []
+  },
+  {
+   "at": "2026-12-02 08:10 ET",
+   "for_day": "2026-12-02",
+   "new": 4,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-01 18:53 ET",
+ "updated": "2026-12-02 08:10 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -1399,39 +1460,5 @@
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "BANC",
-   "company": "Banc of California, Inc.",
-   "filing_day": "2026-12-01",
-   "filing_time": "2026-12-01 17:40",
-   "insiders": "Kauder Joseph",
-   "value": 100030,
-   "insider_price": 24.76,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "SRTA",
-   "company": "Strata Critical Medical, Inc.",
-   "filing_day": "2026-12-01",
-   "filing_time": "2026-12-01 08:25",
-   "insiders": "Heyburn William A.",
-   "value": 99996,
-   "insider_price": 4.79,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "filing_day": "2026-12-01",
-   "filing_time": "2026-12-01 06:09",
-   "insiders": "Yang Donghao",
-   "value": 86230,
-   "insider_price": 0.1,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

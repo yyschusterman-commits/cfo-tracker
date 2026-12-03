@@ -1,6 +1,23 @@
 {
  "signals": [
   {
+   "ticker": "GRML",
+   "company": "Greenland Mines Ltd",
+   "filing_day": "2026-12-02",
+   "filing_time": "2026-12-02 10:17",
+   "insiders": "Leblanc Jeff",
+   "value": 34480,
+   "insider_price": 4.31,
+   "status": "waiting",
+   "note": "",
+   "vol60": 3.061,
+   "adv20": 2981893,
+   "mcap": 63870791,
+   "buy_pct_of_company": 0.054,
+   "score": 90,
+   "limit": 4.4393
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "filing_day": "2026-12-01",
@@ -622,13 +639,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-18 17:38 ET",
-   "for_day": "2026-11-18",
-   "new": 0,
-   "provisional": 1,
-   "errors": []
-  },
-  {
    "at": "2026-11-18 19:26 ET",
    "for_day": "2026-11-18",
    "new": 0,
@@ -1044,9 +1054,16 @@
    "errors": [
     "scrape: OpenInsider scrape failed"
    ]
+  },
+  {
+   "at": "2026-12-02 22:52 ET",
+   "for_day": "2026-12-02",
+   "new": 1,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-02 22:06 ET",
+ "updated": "2026-12-02 22:52 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -1487,17 +1504,5 @@
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "GRML",
-   "company": "Greenland Mines Ltd",
-   "filing_day": "2026-12-02",
-   "filing_time": "2026-12-02 10:17",
-   "insiders": "Leblanc Jeff",
-   "value": 34480,
-   "insider_price": 4.31,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

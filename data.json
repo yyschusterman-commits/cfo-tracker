@@ -1,6 +1,28 @@
 {
  "signals": [
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-03",
+   "filing_time": "2026-12-03 06:10",
+   "insiders": "Yang Donghao",
+   "value": 149986,
+   "insider_price": 0.13,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "OXBR",
+   "company": "Oxbridge Re Holdings Ltd",
+   "filing_day": "2026-12-03",
+   "filing_time": "2026-12-03 07:48",
+   "insiders": "Madhu Sanjay, Timothy Wrendon",
+   "value": 91595,
+   "insider_price": 0.51,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
    "ticker": "GRML",
    "company": "Greenland Mines Ltd",
    "filing_day": "2026-12-02",
@@ -68,10 +90,10 @@
    "entry_date": "2026-12-02",
    "open_price": 1.77,
    "days_held": 1,
-   "ret": 5.65,
-   "spy_ret": 0.18,
-   "excess": 5.47,
-   "net_excess": 3.47
+   "ret": 5.08,
+   "spy_ret": 0.17,
+   "excess": 4.92,
+   "net_excess": 2.92
   },
   {
    "ticker": "BANC",
@@ -201,9 +223,9 @@
    "open_price": 10.34,
    "days_held": 5,
    "ret": 6.48,
-   "spy_ret": 5.13,
-   "excess": 1.35,
-   "net_excess": 0.25
+   "spy_ret": 5.12,
+   "excess": 1.36,
+   "net_excess": 0.26
   },
   {
    "ticker": "GRNT",
@@ -224,10 +246,10 @@
    "entry_date": "2026-11-25",
    "open_price": 5.49,
    "days_held": 5,
-   "ret": 2.15,
-   "spy_ret": 5.13,
-   "excess": -2.98,
-   "net_excess": -4.08
+   "ret": 1.97,
+   "spy_ret": 5.12,
+   "excess": -3.15,
+   "net_excess": -4.25
   },
   {
    "ticker": "FLYX",
@@ -260,9 +282,9 @@
    "open_price": 4.39,
    "days_held": 5,
    "ret": 9.79,
-   "spy_ret": 5.13,
-   "excess": 4.67,
-   "net_excess": 2.67
+   "spy_ret": 5.12,
+   "excess": 4.68,
+   "net_excess": 2.68
   },
   {
    "ticker": "TROX",
@@ -314,9 +336,9 @@
    "open_price": 4.37,
    "days_held": 6,
    "ret": -5.72,
-   "spy_ret": 3.37,
-   "excess": -9.09,
-   "net_excess": -9.79
+   "spy_ret": 3.36,
+   "excess": -9.08,
+   "net_excess": -9.78
   },
   {
    "ticker": "AIIR",
@@ -357,9 +379,9 @@
    "open_price": 4.33,
    "days_held": 6,
    "ret": 34.64,
-   "spy_ret": 3.37,
-   "excess": 31.27,
-   "net_excess": 30.17
+   "spy_ret": 3.36,
+   "excess": 31.28,
+   "net_excess": 30.18
   },
   {
    "ticker": "FLG",
@@ -443,9 +465,9 @@
    "open_price": 11.15,
    "days_held": 8,
    "ret": 20.62,
-   "spy_ret": 3.6,
-   "excess": 17.02,
-   "net_excess": 15.92
+   "spy_ret": 3.59,
+   "excess": 17.03,
+   "net_excess": 15.93
   },
   {
    "ticker": "FBIO",
@@ -508,9 +530,9 @@
    "open_price": 8.56,
    "days_held": 10,
    "ret": 6.89,
-   "spy_ret": 0.8,
-   "excess": 6.09,
-   "net_excess": 4.99
+   "spy_ret": 0.79,
+   "excess": 6.1,
+   "net_excess": 5.0
   },
   {
    "ticker": "MP",
@@ -531,10 +553,10 @@
    "entry_date": "2026-11-18",
    "open_price": 34.77,
    "days_held": 10,
-   "ret": 20.19,
-   "spy_ret": 0.8,
-   "excess": 19.39,
-   "net_excess": 18.69
+   "ret": 20.28,
+   "spy_ret": 0.79,
+   "excess": 19.48,
+   "net_excess": 18.78
   },
   {
    "ticker": "ATEC",
@@ -556,9 +578,9 @@
    "open_price": 6.96,
    "days_held": 10,
    "ret": 0.72,
-   "spy_ret": 0.8,
-   "excess": -0.09,
-   "net_excess": -0.79
+   "spy_ret": 0.79,
+   "excess": -0.07,
+   "net_excess": -0.77
   },
   {
    "ticker": "REI",
@@ -590,10 +612,10 @@
    "entry_date": "2026-11-17",
    "open_price": 36.75,
    "days_held": 10,
-   "ret": 20.19,
-   "spy_ret": 0.12,
-   "excess": 20.07,
-   "net_excess": 19.37
+   "ret": 20.28,
+   "spy_ret": 0.11,
+   "excess": 20.17,
+   "net_excess": 19.47
   },
   {
    "ticker": "BW",
@@ -633,20 +655,13 @@
    "entry_date": "2026-11-17",
    "open_price": 9.95,
    "days_held": 11,
-   "ret": 0.0,
-   "spy_ret": 0.12,
-   "excess": -0.12,
-   "net_excess": -1.22
+   "ret": 0.1,
+   "spy_ret": 0.11,
+   "excess": -0.01,
+   "net_excess": -1.11
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-19 09:26 ET",
-   "for_day": "2026-11-19",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
   {
    "at": "2026-11-19 17:16 ET",
    "for_day": "2026-11-19",
@@ -1063,18 +1078,25 @@
    "new": 0,
    "provisional": 2,
    "errors": []
+  },
+  {
+   "at": "2026-12-03 23:48 ET",
+   "for_day": "2026-12-03",
+   "new": 2,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-03 16:01 ET",
+ "updated": "2026-12-03 23:48 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
   "as_of": "2026-12-03",
-  "intraday": true,
-  "value": 105598.58,
+  "intraday": false,
+  "value": 105599.83,
   "ret": 5.6,
-  "sp_value": 100119.18,
-  "sp_ret": 0.12,
+  "sp_value": 100106.99,
+  "sp_ret": 0.11,
   "cash": 186.3,
   "spy_shares": 0,
   "spy_value": 0.0,
@@ -1088,9 +1110,9 @@
     "shares": 999,
     "bought": "2026-11-17",
     "buy_px": 10.0047,
-    "last_px": 9.95,
-    "value": 9940.05,
-    "ret": -0.55,
+    "last_px": 9.96,
+    "value": 9950.04,
+    "ret": -0.45,
     "days_held": 11,
     "sell_on": "about 2027-02-16"
    },
@@ -1099,9 +1121,9 @@
     "shares": 271,
     "bought": "2026-11-17",
     "buy_px": 36.8786,
-    "last_px": 41.79,
-    "value": 11325.09,
-    "ret": 13.32,
+    "last_px": 41.82,
+    "value": 11333.22,
+    "ret": 13.4,
     "days_held": 11,
     "sell_on": "about 2027-02-16"
    },
@@ -1187,9 +1209,9 @@
     "shares": 1687,
     "bought": "2026-11-25",
     "buy_px": 5.5202,
-    "last_px": 5.5,
-    "value": 9278.5,
-    "ret": 1.63,
+    "last_px": 5.49,
+    "value": 9261.63,
+    "ret": 1.45,
     "days_held": 5,
     "sell_on": "about 2027-02-24"
    }
@@ -1506,34 +1528,11 @@
    },
    {
     "date": "2026-12-03",
-    "value": 105598.58,
-    "sp": 100119.18,
+    "value": 105599.83,
+    "sp": 100106.99,
     "in_stocks": 99.8
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "OXBR",
-   "company": "Oxbridge Re Holdings Ltd",
-   "filing_day": "2026-12-03",
-   "filing_time": "2026-12-03 07:48",
-   "insiders": "Madhu Sanjay, Timothy Wrendon",
-   "value": 91595,
-   "insider_price": 0.51,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "filing_day": "2026-12-03",
-   "filing_time": "2026-12-03 06:10",
-   "insiders": "Yang Donghao",
-   "value": 149986,
-   "insider_price": 0.13,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

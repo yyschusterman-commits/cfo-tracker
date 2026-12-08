@@ -708,13 +708,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-22 00:35 ET",
-   "for_day": "2026-11-22",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
-  {
    "at": "2026-11-23 12:21 ET",
    "for_day": "2026-11-23",
    "new": 0,
@@ -1128,9 +1121,16 @@
    "new": 0,
    "provisional": 0,
    "errors": []
+  },
+  {
+   "at": "2026-12-08 02:09 ET",
+   "for_day": "2026-12-08",
+   "new": 0,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-08 00:05 ET",
+ "updated": "2026-12-08 02:09 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,

@@ -1,6 +1,90 @@
 {
  "signals": [
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-11",
+   "filing_time": "2026-12-11 06:34",
+   "insiders": "Yang Donghao",
+   "value": 153238,
+   "insider_price": 0.12,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "UEC",
+   "company": "Uranium Energy Corp",
+   "filing_day": "2026-12-11",
+   "filing_time": "2026-12-11 12:12",
+   "insiders": "Adnani Amir, Man Josephine, Melbye Scott",
+   "value": 252255,
+   "insider_price": 5.13,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.777,
+   "adv20": 71240284,
+   "mcap": 2542698330,
+   "buy_pct_of_company": 0.0099,
+   "score": 67,
+   "limit": 5.2839
+  },
+  {
+   "ticker": "TISI",
+   "company": "Team Inc",
+   "filing_day": "2026-12-11",
+   "filing_time": "2026-12-11 11:35",
+   "insiders": "Roeder Clinton William",
+   "value": 275312,
+   "insider_price": 26.01,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.564,
+   "adv20": 564330,
+   "mcap": 119903525,
+   "buy_pct_of_company": 0.2296,
+   "score": 86,
+   "limit": 26.7903
+  },
+  {
+   "ticker": "OSTX",
+   "company": "Os Therapies Inc",
+   "filing_day": "2026-12-11",
+   "filing_time": "2026-12-11 06:30",
+   "insiders": "Clem Kerry M, Francis Knuettel II, Romness Paul A.",
+   "value": 113900,
+   "insider_price": 0.8767,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "BORR",
+   "company": "Borr Drilling Ltd",
+   "filing_day": "2026-12-11",
+   "filing_time": "2026-12-11 10:46",
+   "insiders": "Vaaler Magnus",
+   "value": 913000,
+   "insider_price": 1.66,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "BMNM",
+   "company": "Bimini Capital Management, Inc.",
+   "filing_day": "2026-12-11",
+   "filing_time": "2026-12-11 16:19",
+   "insiders": "Haas G Hunter IV",
+   "value": 46940,
+   "insider_price": 2.73,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.863,
+   "adv20": 6150,
+   "mcap": 27206386,
+   "buy_pct_of_company": 0.1725,
+   "score": 94,
+   "limit": 2.8119
+  },
+  {
    "ticker": "CLF",
    "company": "Cleveland-Cliffs Inc.",
    "filing_day": "2026-12-10",
@@ -817,13 +901,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-26 19:37 ET",
-   "for_day": "2026-11-26",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
-  {
    "at": "2026-11-26 22:40 ET",
    "for_day": "2026-11-26",
    "new": 0,
@@ -1237,9 +1314,16 @@
    "new": 0,
    "provisional": 6,
    "errors": []
+  },
+  {
+   "at": "2026-12-12 02:46 ET",
+   "for_day": "2026-12-12",
+   "new": 6,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-11 16:58 ET",
+ "updated": "2026-12-12 02:46 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -1742,72 +1826,5 @@
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "BMNM",
-   "company": "Bimini Capital Management, Inc.",
-   "filing_day": "2026-12-11",
-   "filing_time": "2026-12-11 16:19",
-   "insiders": "Haas G Hunter IV",
-   "value": 46940,
-   "insider_price": 2.73,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "BORR",
-   "company": "Borr Drilling Ltd",
-   "filing_day": "2026-12-11",
-   "filing_time": "2026-12-11 10:46",
-   "insiders": "Vaaler Magnus",
-   "value": 913000,
-   "insider_price": 1.66,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "OSTX",
-   "company": "Os Therapies Inc",
-   "filing_day": "2026-12-11",
-   "filing_time": "2026-12-11 06:30",
-   "insiders": "Clem Kerry M, Francis Knuettel II, Romness Paul A.",
-   "value": 113900,
-   "insider_price": 0.8767,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "TISI",
-   "company": "Team Inc",
-   "filing_day": "2026-12-11",
-   "filing_time": "2026-12-11 11:35",
-   "insiders": "Roeder Clinton William",
-   "value": 275312,
-   "insider_price": 26.01,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "UEC",
-   "company": "Uranium Energy Corp",
-   "filing_day": "2026-12-11",
-   "filing_time": "2026-12-11 12:12",
-   "insiders": "Adnani Amir, Man Josephine, Melbye Scott",
-   "value": 252255,
-   "insider_price": 5.13,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "filing_day": "2026-12-11",
-   "filing_time": "2026-12-11 06:34",
-   "insiders": "Yang Donghao",
-   "value": 153238,
-   "insider_price": 0.12,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

@@ -3,6 +3,95 @@
   {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-15",
+   "filing_time": "2026-12-15 06:02",
+   "insiders": "Yang Donghao",
+   "value": 167763,
+   "insider_price": 0.13,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "TYGO",
+   "company": "Tigo Energy, Inc.",
+   "filing_day": "2026-12-15",
+   "filing_time": "2026-12-15 17:51",
+   "insiders": "Roeschlein Bill",
+   "value": 34190,
+   "insider_price": 0.34,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "TISI",
+   "company": "Team Inc",
+   "filing_day": "2026-12-15",
+   "filing_time": "2026-12-15 11:34",
+   "insiders": "Roeder Clinton William",
+   "value": 95712,
+   "insider_price": 26.75,
+   "status": "skipped",
+   "note": "opened +3.3% vs CFO price (limit not filled)",
+   "vol60": 0.562,
+   "adv20": 541339,
+   "mcap": 123314852,
+   "buy_pct_of_company": 0.0776,
+   "score": 81,
+   "limit": 27.5525,
+   "entry_date": "2026-12-16",
+   "open_price": 27.62
+  },
+  {
+   "ticker": "RNGR",
+   "company": "Ranger Energy Services, Inc.",
+   "filing_day": "2026-12-15",
+   "filing_time": "2026-12-15 18:03",
+   "insiders": "Cougle Melissa",
+   "value": 99111,
+   "insider_price": 10.06,
+   "status": "open",
+   "note": "",
+   "vol60": 0.479,
+   "adv20": 3112482,
+   "mcap": 238457985,
+   "buy_pct_of_company": 0.0416,
+   "score": 70,
+   "limit": 10.3618,
+   "entry_date": "2026-12-16",
+   "open_price": 10.07,
+   "days_held": 0,
+   "ret": -0.5,
+   "spy_ret": -0.32,
+   "excess": -0.18,
+   "net_excess": -1.28
+  },
+  {
+   "ticker": "LOVE",
+   "company": "Lovesac Co",
+   "filing_day": "2026-12-15",
+   "filing_time": "2026-12-15 17:28",
+   "insiders": "Farag Andrew",
+   "value": 41497,
+   "insider_price": 6.02,
+   "status": "open",
+   "note": "",
+   "vol60": 1.525,
+   "adv20": 6078086,
+   "mcap": 85489827,
+   "buy_pct_of_company": 0.0485,
+   "score": 89,
+   "limit": 6.2006,
+   "entry_date": "2026-12-16",
+   "open_price": 5.87,
+   "days_held": 0,
+   "ret": 5.28,
+   "spy_ret": -0.32,
+   "excess": 5.6,
+   "net_excess": 4.5
+  },
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
    "filing_day": "2026-12-11",
    "filing_time": "2026-12-11 06:34",
    "insiders": "Yang Donghao",
@@ -29,11 +118,11 @@
    "limit": 5.2839,
    "entry_date": "2026-12-14",
    "open_price": 5.27,
-   "days_held": 1,
-   "ret": -1.9,
-   "spy_ret": -2.68,
-   "excess": 0.78,
-   "net_excess": 0.08
+   "days_held": 2,
+   "ret": -3.21,
+   "spy_ret": -2.52,
+   "excess": -0.68,
+   "net_excess": -1.38
   },
   {
    "ticker": "TISI",
@@ -118,11 +207,11 @@
    "limit": 11.4536,
    "entry_date": "2026-12-11",
    "open_price": 10.98,
-   "days_held": 2,
-   "ret": -7.38,
-   "spy_ret": -2.03,
-   "excess": -5.35,
-   "net_excess": -6.05
+   "days_held": 3,
+   "ret": -3.28,
+   "spy_ret": -1.87,
+   "excess": -1.41,
+   "net_excess": -2.11
   },
   {
    "ticker": "BFC",
@@ -248,11 +337,11 @@
    "limit": 3.0488,
    "entry_date": "2026-12-08",
    "open_price": 2.83,
-   "days_held": 5,
-   "ret": 8.96,
-   "spy_ret": -4.73,
-   "excess": 13.7,
-   "net_excess": 11.7
+   "days_held": 6,
+   "ret": 12.37,
+   "spy_ret": -4.58,
+   "excess": 16.95,
+   "net_excess": 14.95
   },
   {
    "ticker": "YSG",
@@ -343,11 +432,11 @@
    "limit": 3.5089,
    "entry_date": "2026-12-02",
    "open_price": 1.77,
-   "days_held": 9,
-   "ret": -2.82,
-   "spy_ret": -6.69,
-   "excess": 3.87,
-   "net_excess": 1.87
+   "days_held": 10,
+   "ret": -5.08,
+   "spy_ret": -6.54,
+   "excess": 1.45,
+   "net_excess": -0.55
   },
   {
    "ticker": "BANC",
@@ -475,11 +564,11 @@
    "limit": 10.4133,
    "entry_date": "2026-11-25",
    "open_price": 10.34,
-   "days_held": 13,
-   "ret": -20.21,
-   "spy_ret": -2.08,
-   "excess": -18.13,
-   "net_excess": -19.23
+   "days_held": 14,
+   "ret": -20.99,
+   "spy_ret": -1.92,
+   "excess": -19.07,
+   "net_excess": -20.17
   },
   {
    "ticker": "GRNT",
@@ -499,11 +588,11 @@
    "limit": 5.6547,
    "entry_date": "2026-11-25",
    "open_price": 5.49,
-   "days_held": 13,
-   "ret": -11.41,
-   "spy_ret": -2.08,
-   "excess": -9.32,
-   "net_excess": -10.42
+   "days_held": 14,
+   "ret": -10.75,
+   "spy_ret": -1.92,
+   "excess": -8.83,
+   "net_excess": -9.93
   },
   {
    "ticker": "FLYX",
@@ -588,11 +677,11 @@
    "limit": 4.6196,
    "entry_date": "2026-11-24",
    "open_price": 4.37,
-   "days_held": 14,
-   "ret": -17.85,
-   "spy_ret": -3.72,
-   "excess": -14.13,
-   "net_excess": -14.83
+   "days_held": 15,
+   "ret": -17.39,
+   "spy_ret": -3.56,
+   "excess": -13.83,
+   "net_excess": -14.53
   },
   {
    "ticker": "AIIR",
@@ -631,11 +720,11 @@
    "limit": 4.3569,
    "entry_date": "2026-11-24",
    "open_price": 4.33,
-   "days_held": 14,
-   "ret": 30.72,
-   "spy_ret": -3.72,
-   "excess": 34.43,
-   "net_excess": 33.33
+   "days_held": 15,
+   "ret": 34.88,
+   "spy_ret": -3.56,
+   "excess": 38.44,
+   "net_excess": 37.34
   },
   {
    "ticker": "FLG",
@@ -717,11 +806,11 @@
    "limit": 11.7317,
    "entry_date": "2026-11-20",
    "open_price": 11.15,
-   "days_held": 16,
-   "ret": 3.83,
-   "spy_ret": -3.5,
-   "excess": 7.33,
-   "net_excess": 6.23
+   "days_held": 17,
+   "ret": 6.84,
+   "spy_ret": -3.35,
+   "excess": 10.19,
+   "net_excess": 9.09
   },
   {
    "ticker": "FBIO",
@@ -782,11 +871,11 @@
    "limit": 8.5954,
    "entry_date": "2026-11-18",
    "open_price": 8.56,
-   "days_held": 18,
-   "ret": 9.11,
-   "spy_ret": -6.11,
-   "excess": 15.22,
-   "net_excess": 14.12
+   "days_held": 19,
+   "ret": 7.42,
+   "spy_ret": -5.96,
+   "excess": 13.37,
+   "net_excess": 12.27
   },
   {
    "ticker": "MP",
@@ -806,11 +895,11 @@
    "limit": 35.9058,
    "entry_date": "2026-11-18",
    "open_price": 34.77,
-   "days_held": 18,
-   "ret": -4.57,
-   "spy_ret": -6.11,
-   "excess": 1.54,
-   "net_excess": 0.84
+   "days_held": 19,
+   "ret": -5.59,
+   "spy_ret": -5.96,
+   "excess": 0.36,
+   "net_excess": -0.34
   },
   {
    "ticker": "ATEC",
@@ -830,11 +919,11 @@
    "limit": 6.9937,
    "entry_date": "2026-11-18",
    "open_price": 6.96,
-   "days_held": 18,
+   "days_held": 19,
    "ret": 7.9,
-   "spy_ret": -6.11,
-   "excess": 14.01,
-   "net_excess": 13.31
+   "spy_ret": -5.96,
+   "excess": 13.86,
+   "net_excess": 13.16
   },
   {
    "ticker": "REI",
@@ -865,11 +954,11 @@
    "limit": 37.8525,
    "entry_date": "2026-11-17",
    "open_price": 36.75,
-   "days_held": 18,
-   "ret": -4.57,
-   "spy_ret": -6.75,
-   "excess": 2.17,
-   "net_excess": 1.47
+   "days_held": 19,
+   "ret": -5.59,
+   "spy_ret": -6.6,
+   "excess": 1.0,
+   "net_excess": 0.3
   },
   {
    "ticker": "BW",
@@ -908,21 +997,14 @@
    "limit": 10.1558,
    "entry_date": "2026-11-17",
    "open_price": 9.95,
-   "days_held": 19,
-   "ret": -6.13,
-   "spy_ret": -6.75,
-   "excess": 0.62,
-   "net_excess": -0.48
+   "days_held": 20,
+   "ret": -8.54,
+   "spy_ret": -6.6,
+   "excess": -1.95,
+   "net_excess": -3.05
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-01 00:57 ET",
-   "for_day": "2026-12-01",
-   "new": 1,
-   "provisional": 0,
-   "errors": []
-  },
   {
    "at": "2026-12-01 01:56 ET",
    "for_day": "2026-12-01",
@@ -1337,18 +1419,25 @@
    "new": 0,
    "provisional": 5,
    "errors": []
+  },
+  {
+   "at": "2026-12-16 09:51 ET",
+   "for_day": "2026-12-16",
+   "new": 5,
+   "provisional": 1,
+   "errors": []
   }
  ],
- "updated": "2026-12-15 19:24 ET",
+ "updated": "2026-12-16 09:51 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
-  "as_of": "2026-12-15",
-  "intraday": false,
-  "value": 93492.78,
-  "ret": -6.51,
-  "sp_value": 93252.89,
-  "sp_ret": -6.75,
+  "as_of": "2026-12-16",
+  "intraday": true,
+  "value": 93711.09,
+  "ret": -6.29,
+  "sp_value": 93404.57,
+  "sp_ret": -6.6,
   "cash": 186.3,
   "spy_shares": 0,
   "spy_value": 0.0,
@@ -1362,10 +1451,10 @@
     "shares": 999,
     "bought": "2026-11-17",
     "buy_px": 10.0047,
-    "last_px": 9.34,
-    "value": 9330.66,
-    "ret": -6.64,
-    "days_held": 19,
+    "last_px": 9.1,
+    "value": 9090.9,
+    "ret": -9.04,
+    "days_held": 20,
     "sell_on": "about 2027-02-16"
    },
    {
@@ -1373,10 +1462,10 @@
     "shares": 271,
     "bought": "2026-11-17",
     "buy_px": 36.8786,
-    "last_px": 33.18,
-    "value": 8991.78,
-    "ret": -10.03,
-    "days_held": 19,
+    "last_px": 32.825,
+    "value": 8895.58,
+    "ret": -10.99,
+    "days_held": 20,
     "sell_on": "about 2027-02-16"
    },
    {
@@ -1384,10 +1473,10 @@
     "shares": 1141,
     "bought": "2026-11-18",
     "buy_px": 8.6071,
-    "last_px": 9.34,
-    "value": 10656.94,
-    "ret": 8.52,
-    "days_held": 18,
+    "last_px": 9.195,
+    "value": 10491.49,
+    "ret": 6.83,
+    "days_held": 19,
     "sell_on": "about 2027-02-17"
    },
    {
@@ -1398,7 +1487,7 @@
     "last_px": 7.51,
     "value": 10559.06,
     "ret": 7.53,
-    "days_held": 18,
+    "days_held": 19,
     "sell_on": "about 2027-02-17"
    },
    {
@@ -1406,10 +1495,10 @@
     "shares": 873,
     "bought": "2026-11-20",
     "buy_px": 11.0203,
-    "last_px": 11.38,
-    "value": 9934.74,
-    "ret": 3.26,
-    "days_held": 16,
+    "last_px": 11.71,
+    "value": 10222.83,
+    "ret": 6.26,
+    "days_held": 17,
     "sell_on": "about 2027-02-19"
    },
    {
@@ -1417,10 +1506,10 @@
     "shares": 2237,
     "bought": "2026-11-24",
     "buy_px": 4.3538,
-    "last_px": 5.66,
-    "value": 12661.42,
-    "ret": 30.0,
-    "days_held": 14,
+    "last_px": 5.8401,
+    "value": 13064.3,
+    "ret": 34.14,
+    "days_held": 15,
     "sell_on": "about 2027-02-23"
    },
    {
@@ -1428,10 +1517,10 @@
     "shares": 2221,
     "bought": "2026-11-24",
     "buy_px": 4.3853,
-    "last_px": 3.59,
-    "value": 7973.39,
-    "ret": -18.14,
-    "days_held": 14,
+    "last_px": 3.61,
+    "value": 8017.81,
+    "ret": -17.68,
+    "days_held": 15,
     "sell_on": "about 2027-02-23"
    },
    {
@@ -1450,10 +1539,10 @@
     "shares": 934,
     "bought": "2026-11-25",
     "buy_px": 10.3969,
-    "last_px": 8.25,
-    "value": 7705.5,
-    "ret": -20.65,
-    "days_held": 13,
+    "last_px": 8.17,
+    "value": 7630.78,
+    "ret": -21.42,
+    "days_held": 14,
     "sell_on": "about 2027-02-24"
    },
    {
@@ -1461,10 +1550,10 @@
     "shares": 1687,
     "bought": "2026-11-25",
     "buy_px": 5.5202,
-    "last_px": 4.77,
-    "value": 8046.99,
-    "ret": -11.6,
-    "days_held": 13,
+    "last_px": 4.805,
+    "value": 8106.03,
+    "ret": -10.96,
+    "days_held": 14,
     "sell_on": "about 2027-02-24"
    }
   ],
@@ -1749,6 +1838,26 @@
     "amount": 0.0,
     "cash": 186.3,
     "note": "all 10 slots full"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "SKIP",
+    "ticker": "LOVE",
+    "shares": 0,
+    "price": null,
+    "amount": 0.0,
+    "cash": 186.3,
+    "note": "all 10 slots full"
+   },
+   {
+    "date": "2026-12-16",
+    "action": "SKIP",
+    "ticker": "RNGR",
+    "shares": 0,
+    "price": null,
+    "amount": 0.0,
+    "cash": 186.3,
+    "note": "all 10 slots full"
    }
   ],
   "history": [
@@ -1871,62 +1980,24 @@
     "value": 93492.78,
     "sp": 93252.89,
     "in_stocks": 99.8
+   },
+   {
+    "date": "2026-12-16",
+    "value": 93711.09,
+    "sp": 93404.57,
+    "in_stocks": 99.8
    }
   ]
  },
  "pending_filings": [
   {
-   "ticker": "LOVE",
-   "company": "Lovesac Co",
-   "filing_day": "2026-12-15",
-   "filing_time": "2026-12-15 17:28",
-   "insiders": "Farag Andrew",
-   "value": 41497,
-   "insider_price": 6.02,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "RNGR",
-   "company": "Ranger Energy Services, Inc.",
-   "filing_day": "2026-12-15",
-   "filing_time": "2026-12-15 18:03",
-   "insiders": "Cougle Melissa",
-   "value": 99111,
-   "insider_price": 10.06,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "TISI",
-   "company": "Team Inc",
-   "filing_day": "2026-12-15",
-   "filing_time": "2026-12-15 11:34",
-   "insiders": "Roeder Clinton William",
-   "value": 95712,
-   "insider_price": 26.75,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "TYGO",
-   "company": "Tigo Energy, Inc.",
-   "filing_day": "2026-12-15",
-   "filing_time": "2026-12-15 17:51",
-   "insiders": "Roeschlein Bill",
-   "value": 34190,
-   "insider_price": 0.34,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "filing_day": "2026-12-15",
-   "filing_time": "2026-12-15 06:02",
-   "insiders": "Yang Donghao",
-   "value": 167763,
-   "insider_price": 0.13,
+   "ticker": "CLF",
+   "company": "Cleveland-Cliffs Inc.",
+   "filing_day": "2026-12-16",
+   "filing_time": "2026-12-16 09:17",
+   "insiders": "Goncalves Celso L Jr",
+   "value": 510875,
+   "insider_price": 10.22,
    "status": "provisional",
    "note": "Reported today; pending nightly review"
   }

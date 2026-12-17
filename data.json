@@ -1,6 +1,90 @@
 {
  "signals": [
   {
+   "ticker": "TYGO",
+   "company": "Tigo Energy, Inc.",
+   "filing_day": "2026-12-16",
+   "filing_time": "2026-12-16 16:48",
+   "insiders": "Roeschlein Bill",
+   "value": 61830,
+   "insider_price": 0.34,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "LFMD",
+   "company": "Lifemd, Inc.",
+   "filing_day": "2026-12-16",
+   "filing_time": "2026-12-16 13:53",
+   "insiders": "Kavthekar Atul, Schreiber Justin",
+   "value": 138554,
+   "insider_price": 1.49,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "INTR",
+   "company": "Inter & Co, Inc.",
+   "filing_day": "2026-12-16",
+   "filing_time": "2026-12-16 17:35",
+   "insiders": "Horacio Stel Santiago",
+   "value": 150819,
+   "insider_price": 3.98,
+   "status": "waiting",
+   "note": "",
+   "vol60": 1.134,
+   "adv20": 26943885,
+   "mcap": 1757342028,
+   "buy_pct_of_company": 0.0086,
+   "score": 70,
+   "limit": 4.0994
+  },
+  {
+   "ticker": "DLHC",
+   "company": "Dlh Holdings Corp.",
+   "filing_day": "2026-12-16",
+   "filing_time": "2026-12-16 15:49",
+   "insiders": "Johnbull Kathryn M., Oroho Steven Vincent Jr",
+   "value": 98550,
+   "insider_price": 1.66,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "CLF",
+   "company": "Cleveland-Cliffs Inc.",
+   "filing_day": "2026-12-16",
+   "filing_time": "2026-12-16 09:17",
+   "insiders": "Goncalves Celso L Jr",
+   "value": 510875,
+   "insider_price": 10.22,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.739,
+   "adv20": 193160896,
+   "mcap": 5831378353,
+   "buy_pct_of_company": 0.0088,
+   "score": 65,
+   "limit": 10.5266
+  },
+  {
+   "ticker": "CE",
+   "company": "Celanese Corp",
+   "filing_day": "2026-12-16",
+   "filing_time": "2026-12-16 20:31",
+   "insiders": "Kyrish Chuck",
+   "value": 124515,
+   "insider_price": 41.51,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.406,
+   "adv20": 80009429,
+   "mcap": 4555836736,
+   "buy_pct_of_company": 0.0027,
+   "score": 37,
+   "limit": 42.7553
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "filing_day": "2026-12-15",
@@ -1006,13 +1090,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-01 18:53 ET",
-   "for_day": "2026-12-01",
-   "new": 0,
-   "provisional": 3,
-   "errors": []
-  },
-  {
    "at": "2026-12-02 08:10 ET",
    "for_day": "2026-12-02",
    "new": 4,
@@ -1426,9 +1503,16 @@
    "new": 0,
    "provisional": 5,
    "errors": []
+  },
+  {
+   "at": "2026-12-17 05:31 ET",
+   "for_day": "2026-12-17",
+   "new": 6,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-16 18:06 ET",
+ "updated": "2026-12-17 05:31 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -1989,61 +2073,5 @@
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "CLF",
-   "company": "Cleveland-Cliffs Inc.",
-   "filing_day": "2026-12-16",
-   "filing_time": "2026-12-16 09:17",
-   "insiders": "Goncalves Celso L Jr",
-   "value": 510875,
-   "insider_price": 10.22,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "DLHC",
-   "company": "Dlh Holdings Corp.",
-   "filing_day": "2026-12-16",
-   "filing_time": "2026-12-16 15:49",
-   "insiders": "Johnbull Kathryn M., Oroho Steven Vincent Jr",
-   "value": 98550,
-   "insider_price": 1.66,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "INTR",
-   "company": "Inter & Co, Inc.",
-   "filing_day": "2026-12-16",
-   "filing_time": "2026-12-16 17:35",
-   "insiders": "Horacio Stel Santiago",
-   "value": 150819,
-   "insider_price": 3.98,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "LFMD",
-   "company": "Lifemd, Inc.",
-   "filing_day": "2026-12-16",
-   "filing_time": "2026-12-16 13:53",
-   "insiders": "Kavthekar Atul, Schreiber Justin",
-   "value": 138554,
-   "insider_price": 1.49,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "TYGO",
-   "company": "Tigo Energy, Inc.",
-   "filing_day": "2026-12-16",
-   "filing_time": "2026-12-16 16:48",
-   "insiders": "Roeschlein Bill",
-   "value": 61830,
-   "insider_price": 0.34,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

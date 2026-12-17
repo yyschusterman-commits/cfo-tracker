@@ -1090,13 +1090,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-02 08:56 ET",
-   "for_day": "2026-12-02",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
-  {
    "at": "2026-12-02 11:51 ET",
    "for_day": "2026-12-02",
    "new": 0,
@@ -1510,9 +1503,16 @@
    "new": 0,
    "provisional": 0,
    "errors": []
+  },
+  {
+   "at": "2026-12-17 06:40 ET",
+   "for_day": "2026-12-17",
+   "new": 0,
+   "provisional": 1,
+   "errors": []
   }
  ],
- "updated": "2026-12-17 05:59 ET",
+ "updated": "2026-12-17 06:40 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -2073,5 +2073,17 @@
    }
   ]
  },
- "pending_filings": []
+ "pending_filings": [
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-17",
+   "filing_time": "2026-12-17 06:37",
+   "insiders": "Yang Donghao",
+   "value": 178356,
+   "insider_price": 0.13,
+   "status": "provisional",
+   "note": "Reported today; pending nightly review"
+  }
+ ]
 }

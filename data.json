@@ -1,6 +1,17 @@
 {
  "signals": [
   {
+   "ticker": "ELUT",
+   "company": "Elutia Inc.",
+   "filing_day": "2026-12-18",
+   "filing_time": "2026-12-18 08:45",
+   "insiders": "Ferguson Matthew, Rakin Kevin",
+   "value": 392400,
+   "insider_price": 1.045,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "filing_day": "2026-12-17",
@@ -72,9 +83,9 @@
    "open_price": 3.99,
    "days_held": 1,
    "ret": 2.25,
-   "spy_ret": 3.19,
-   "excess": -0.94,
-   "net_excess": -1.64
+   "spy_ret": 3.53,
+   "excess": -1.28,
+   "net_excess": -1.98
   },
   {
    "ticker": "DLHC",
@@ -126,9 +137,9 @@
    "open_price": 42.28,
    "days_held": 1,
    "ret": 2.18,
-   "spy_ret": 3.19,
-   "excess": -1.01,
-   "net_excess": -1.71
+   "spy_ret": 3.53,
+   "excess": -1.35,
+   "net_excess": -2.05
   },
   {
    "ticker": "YSG",
@@ -191,9 +202,9 @@
    "open_price": 10.07,
    "days_held": 2,
    "ret": 10.03,
-   "spy_ret": 5.13,
-   "excess": 4.9,
-   "net_excess": 3.8
+   "spy_ret": 5.47,
+   "excess": 4.56,
+   "net_excess": 3.46
   },
   {
    "ticker": "LOVE",
@@ -215,9 +226,9 @@
    "open_price": 5.87,
    "days_held": 2,
    "ret": 0.85,
-   "spy_ret": 5.13,
-   "excess": -4.28,
-   "net_excess": -5.38
+   "spy_ret": 5.47,
+   "excess": -4.62,
+   "net_excess": -5.72
   },
   {
    "ticker": "YSG",
@@ -250,9 +261,9 @@
    "open_price": 5.27,
    "days_held": 4,
    "ret": 8.16,
-   "spy_ret": 2.8,
-   "excess": 5.36,
-   "net_excess": 4.66
+   "spy_ret": 3.14,
+   "excess": 5.02,
+   "net_excess": 4.32
   },
   {
    "ticker": "TISI",
@@ -315,9 +326,9 @@
    "open_price": 2.76,
    "days_held": 4,
    "ret": -13.77,
-   "spy_ret": 2.8,
-   "excess": -16.57,
-   "net_excess": -18.57
+   "spy_ret": 3.14,
+   "excess": -16.91,
+   "net_excess": -18.91
   },
   {
    "ticker": "CLF",
@@ -339,9 +350,9 @@
    "open_price": 10.98,
    "days_held": 5,
    "ret": 8.47,
-   "spy_ret": 3.49,
-   "excess": 4.98,
-   "net_excess": 4.28
+   "spy_ret": 3.83,
+   "excess": 4.64,
+   "net_excess": 3.94
   },
   {
    "ticker": "BFC",
@@ -469,9 +480,9 @@
    "open_price": 2.83,
    "days_held": 8,
    "ret": 22.22,
-   "spy_ret": 0.64,
-   "excess": 21.59,
-   "net_excess": 19.59
+   "spy_ret": 0.96,
+   "excess": 21.26,
+   "net_excess": 19.26
   },
   {
    "ticker": "YSG",
@@ -564,9 +575,9 @@
    "open_price": 1.77,
    "days_held": 12,
    "ret": -8.47,
-   "spy_ret": -1.43,
-   "excess": -7.04,
-   "net_excess": -9.04
+   "spy_ret": -1.11,
+   "excess": -7.36,
+   "net_excess": -9.36
   },
   {
    "ticker": "BANC",
@@ -696,9 +707,9 @@
    "open_price": 10.34,
    "days_held": 16,
    "ret": -19.73,
-   "spy_ret": 3.44,
-   "excess": -23.17,
-   "net_excess": -24.27
+   "spy_ret": 3.78,
+   "excess": -23.51,
+   "net_excess": -24.61
   },
   {
    "ticker": "GRNT",
@@ -720,9 +731,9 @@
    "open_price": 5.49,
    "days_held": 16,
    "ret": -7.88,
-   "spy_ret": 3.44,
-   "excess": -11.32,
-   "net_excess": -12.42
+   "spy_ret": 3.78,
+   "excess": -11.65,
+   "net_excess": -12.75
   },
   {
    "ticker": "FLYX",
@@ -755,9 +766,9 @@
    "open_price": 4.39,
    "days_held": 16,
    "ret": -21.18,
-   "spy_ret": 3.44,
-   "excess": -24.62,
-   "net_excess": -26.62
+   "spy_ret": 3.78,
+   "excess": -24.96,
+   "net_excess": -26.96
   },
   {
    "ticker": "TROX",
@@ -809,9 +820,9 @@
    "open_price": 4.37,
    "days_held": 17,
    "ret": -8.47,
-   "spy_ret": 1.71,
-   "excess": -10.18,
-   "net_excess": -10.88
+   "spy_ret": 2.04,
+   "excess": -10.51,
+   "net_excess": -11.21
   },
   {
    "ticker": "AIIR",
@@ -852,9 +863,9 @@
    "open_price": 4.33,
    "days_held": 17,
    "ret": 56.35,
-   "spy_ret": 1.71,
-   "excess": 54.64,
-   "net_excess": 53.54
+   "spy_ret": 2.04,
+   "excess": 54.31,
+   "net_excess": 53.21
   },
   {
    "ticker": "FLG",
@@ -938,9 +949,9 @@
    "open_price": 11.15,
    "days_held": 19,
    "ret": 14.23,
-   "spy_ret": 1.94,
-   "excess": 12.3,
-   "net_excess": 11.2
+   "spy_ret": 2.27,
+   "excess": 11.96,
+   "net_excess": 10.86
   },
   {
    "ticker": "FBIO",
@@ -1003,9 +1014,9 @@
    "open_price": 8.56,
    "days_held": 21,
    "ret": 9.46,
-   "spy_ret": -0.82,
-   "excess": 10.28,
-   "net_excess": 9.18
+   "spy_ret": -0.49,
+   "excess": 9.95,
+   "net_excess": 8.85
   },
   {
    "ticker": "MP",
@@ -1027,9 +1038,9 @@
    "open_price": 34.77,
    "days_held": 21,
    "ret": 0.98,
-   "spy_ret": -0.82,
-   "excess": 1.79,
-   "net_excess": 1.09
+   "spy_ret": -0.49,
+   "excess": 1.47,
+   "net_excess": 0.77
   },
   {
    "ticker": "ATEC",
@@ -1051,9 +1062,9 @@
    "open_price": 6.96,
    "days_held": 21,
    "ret": 12.21,
-   "spy_ret": -0.82,
-   "excess": 13.03,
-   "net_excess": 12.33
+   "spy_ret": -0.49,
+   "excess": 12.7,
+   "net_excess": 12.0
   },
   {
    "ticker": "REI",
@@ -1086,9 +1097,9 @@
    "open_price": 36.75,
    "days_held": 21,
    "ret": 0.98,
-   "spy_ret": -1.49,
-   "excess": 2.47,
-   "net_excess": 1.77
+   "spy_ret": -1.17,
+   "excess": 2.15,
+   "net_excess": 1.45
   },
   {
    "ticker": "BW",
@@ -1129,19 +1140,12 @@
    "open_price": 9.95,
    "days_held": 22,
    "ret": 0.4,
-   "spy_ret": -1.49,
-   "excess": 1.89,
-   "net_excess": 0.79
+   "spy_ret": -1.17,
+   "excess": 1.57,
+   "net_excess": 0.47
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-04 00:57 ET",
-   "for_day": "2026-12-04",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
   {
    "at": "2026-12-04 04:45 ET",
    "for_day": "2026-12-04",
@@ -1554,9 +1558,16 @@
    "new": 0,
    "provisional": 1,
    "errors": []
+  },
+  {
+   "at": "2026-12-19 04:38 ET",
+   "for_day": "2026-12-19",
+   "new": 1,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-18 19:38 ET",
+ "updated": "2026-12-19 04:38 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -1564,8 +1575,8 @@
   "intraday": false,
   "value": 100008.72,
   "ret": 0.01,
-  "sp_value": 98510.27,
-  "sp_ret": -1.49,
+  "sp_value": 98831.44,
+  "sp_ret": -1.17,
   "cash": 186.3,
   "spy_shares": 0,
   "spy_value": 0.0,
@@ -2030,13 +2041,13 @@
    {
     "date": "2026-11-20",
     "value": 93173.2,
-    "sp": 93420.82,
+    "sp": 93420.81,
     "in_stocks": 49.6
    },
    {
     "date": "2026-11-23",
     "value": 97425.25,
-    "sp": 97819.58,
+    "sp": 97819.57,
     "in_stocks": 49.5
    },
    {
@@ -2090,19 +2101,19 @@
    {
     "date": "2026-12-07",
     "value": 98704.63,
-    "sp": 97663.84,
+    "sp": 97663.83,
     "in_stocks": 99.8
    },
    {
     "date": "2026-12-08",
     "value": 98814.76,
-    "sp": 98099.92,
+    "sp": 98099.91,
     "in_stocks": 99.8
    },
    {
     "date": "2026-12-09",
     "value": 102670.53,
-    "sp": 98152.74,
+    "sp": 98152.73,
     "in_stocks": 99.8
    },
    {
@@ -2114,7 +2125,7 @@
    {
     "date": "2026-12-11",
     "value": 93507.17,
-    "sp": 95517.27,
+    "sp": 95517.26,
     "in_stocks": 99.8
    },
    {
@@ -2126,7 +2137,7 @@
    {
     "date": "2026-12-15",
     "value": 93492.78,
-    "sp": 93252.89,
+    "sp": 93252.88,
     "in_stocks": 99.8
    },
    {
@@ -2144,22 +2155,10 @@
    {
     "date": "2026-12-18",
     "value": 100008.72,
-    "sp": 98510.27,
+    "sp": 98831.44,
     "in_stocks": 99.8
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "ELUT",
-   "company": "Elutia Inc.",
-   "filing_day": "2026-12-18",
-   "filing_time": "2026-12-18 08:45",
-   "insiders": "Ferguson Matthew, Rakin Kevin",
-   "value": 392400,
-   "insider_price": 1.045,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

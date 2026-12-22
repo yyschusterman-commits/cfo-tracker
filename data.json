@@ -324,11 +324,11 @@
    "limit": 2.8119,
    "entry_date": "2026-12-14",
    "open_price": 2.76,
-   "days_held": 4,
+   "days_held": 5,
    "ret": -13.77,
-   "spy_ret": 3.14,
-   "excess": -16.91,
-   "net_excess": -18.91
+   "spy_ret": 3.72,
+   "excess": -17.49,
+   "net_excess": -19.49
   },
   {
    "ticker": "CLF",
@@ -1061,10 +1061,10 @@
    "entry_date": "2026-11-18",
    "open_price": 6.96,
    "days_held": 22,
-   "ret": 14.44,
+   "ret": 14.51,
    "spy_ret": 0.07,
-   "excess": 14.37,
-   "net_excess": 13.67
+   "excess": 14.44,
+   "net_excess": 13.74
   },
   {
    "ticker": "REI",
@@ -1146,13 +1146,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-04 21:56 ET",
-   "for_day": "2026-12-04",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
   {
    "at": "2026-12-05 07:36 ET",
    "for_day": "2026-12-05",
@@ -1565,16 +1558,23 @@
    "new": 0,
    "provisional": 3,
    "errors": []
+  },
+  {
+   "at": "2026-12-21 21:43 ET",
+   "for_day": "2026-12-21",
+   "new": 0,
+   "provisional": 3,
+   "errors": []
   }
  ],
- "updated": "2026-12-21 18:03 ET",
+ "updated": "2026-12-21 21:43 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
   "as_of": "2026-12-21",
   "intraday": false,
-  "value": 102438.85,
-  "ret": 2.44,
+  "value": 102445.88,
+  "ret": 2.45,
   "sp_value": 99387.15,
   "sp_ret": -0.61,
   "cash": 186.3,
@@ -1623,9 +1623,9 @@
     "shares": 1406,
     "bought": "2026-11-18",
     "buy_px": 6.9844,
-    "last_px": 7.965,
-    "value": 11198.79,
-    "ret": 14.04,
+    "last_px": 7.97,
+    "value": 11205.82,
+    "ret": 14.11,
     "days_held": 22,
     "sell_on": "about 2027-02-17"
    },
@@ -2160,7 +2160,7 @@
    },
    {
     "date": "2026-12-21",
-    "value": 102438.85,
+    "value": 102445.88,
     "sp": 99387.15,
     "in_stocks": 99.8
    }

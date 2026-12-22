@@ -1,6 +1,45 @@
 {
  "signals": [
   {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-21",
+   "filing_time": "2026-12-21 06:15",
+   "insiders": "Yang Donghao",
+   "value": 175883,
+   "insider_price": 0.12,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "TROX",
+   "company": "Tronox Holdings Plc",
+   "filing_day": "2026-12-21",
+   "filing_time": "2026-12-21 08:45",
+   "insiders": "Srivisal John",
+   "value": 296735,
+   "insider_price": 1.75,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "SATL",
+   "company": "Satellogic Inc.",
+   "filing_day": "2026-12-21",
+   "filing_time": "2026-12-21 17:03",
+   "insiders": "Greer Dustin Yoshio",
+   "value": 43596,
+   "insider_price": 2.18,
+   "status": "waiting",
+   "note": "",
+   "vol60": 1.082,
+   "adv20": 12541446,
+   "mcap": 335922223,
+   "buy_pct_of_company": 0.013,
+   "score": 75,
+   "limit": 2.2454
+  },
+  {
    "ticker": "ELUT",
    "company": "Elutia Inc.",
    "filing_day": "2026-12-18",
@@ -1147,13 +1186,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-05 07:36 ET",
-   "for_day": "2026-12-05",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
-  {
    "at": "2026-12-05 08:23 ET",
    "for_day": "2026-12-05",
    "new": 0,
@@ -1565,9 +1597,16 @@
    "new": 0,
    "provisional": 3,
    "errors": []
+  },
+  {
+   "at": "2026-12-22 03:48 ET",
+   "for_day": "2026-12-22",
+   "new": 3,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-21 21:43 ET",
+ "updated": "2026-12-22 03:48 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -2166,39 +2205,5 @@
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "SATL",
-   "company": "Satellogic Inc.",
-   "filing_day": "2026-12-21",
-   "filing_time": "2026-12-21 17:03",
-   "insiders": "Greer Dustin Yoshio",
-   "value": 43596,
-   "insider_price": 2.18,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "TROX",
-   "company": "Tronox Holdings Plc",
-   "filing_day": "2026-12-21",
-   "filing_time": "2026-12-21 08:45",
-   "insiders": "Srivisal John",
-   "value": 296735,
-   "insider_price": 1.75,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "filing_day": "2026-12-21",
-   "filing_time": "2026-12-21 06:15",
-   "insiders": "Yang Donghao",
-   "value": 175883,
-   "insider_price": 0.12,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

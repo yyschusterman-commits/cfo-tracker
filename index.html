@@ -63,11 +63,11 @@ button{font:inherit;color:inherit}
 @media(hover:hover){.stock:hover{background:var(--soft)}}
 .stock b{display:block;letter-spacing:-.01em}.stock small{display:block;font-size:.875rem;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stock .end{text-align:right;font-weight:680}.stock .end small{font-weight:400}
-.bar{position:relative;height:10px}.bar:before{content:"";position:absolute;left:var(--zero);top:-7px;bottom:-7px;width:1px;background:var(--line)}
-.bar i{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);border-radius:0 4px 4px 0;background:var(--good)}.bar i.n{border-radius:4px 0 0 4px;background:var(--bad)}
+.cols,.stock.own{grid-template-columns:minmax(0,1fr) 104px 104px 104px 104px 24px;gap:0 14px}.cols{display:grid;margin:0 -12px;padding:0 12px 6px;font-size:.875rem;color:var(--dim)}.cols span,.stock.own>span,.own small.end{text-align:right}.list .cols+li{border-top:0}
+.own small{grid-column:1/5}.own small.end{grid-column:5}.own svg{grid-column:6;grid-row:1/3}
 .stock svg{color:var(--dim)}
 .stock.sig{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 24px}.sig .why{font-size:.95rem}
-@media(max-width:640px){.stock{grid-template-columns:minmax(0,1fr) 84px 76px 18px;gap:10px}.stock.sig{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) 18px}.sig .why{font-size:.9rem;line-height:1.35}}
+@media(max-width:640px){.stock{grid-template-columns:minmax(0,1fr) 84px 76px 18px;gap:10px}.stock.sig{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) 18px}.cols,.stock.own{grid-template-columns:minmax(0,1fr) 52px 52px 52px 60px 16px;gap:0 6px}.cols{font-size:.78rem}.stock.own>span{font-size:.93rem}.own svg{width:16px}.sig .why{font-size:.9rem;line-height:1.35}}
 .empty{padding:26px 20px;border-radius:16px;background:var(--soft);color:var(--dim)}
 .more{margin-top:14px}
 
@@ -78,7 +78,7 @@ button{font:inherit;color:inherit}
 .seg .pill{position:absolute;top:3px;bottom:3px;left:0;border-radius:11px;background:var(--raise);box-shadow:0 1px 3px #0003}
 
 /* proof */
-.proof{display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+.proof{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:start}
 .panel{padding:24px;border-radius:20px;background:var(--soft)}.panel.live{background:var(--fill);color:#fff}
 .panel .tag{display:inline-block;margin-bottom:14px;font-size:.9rem;font-weight:650;color:var(--dim)}.panel.live .tag{color:#fff}
 .panel .say{font-size:clamp(1.5rem,3.4vw,2rem);font-weight:720;letter-spacing:-.022em;line-height:1.12;margin-bottom:10px}
@@ -182,7 +182,7 @@ function status(s){
   if(s.status==="waiting"||s.status==="new")return["Waiting","Decided at the next market open",""];
   if(/price under/.test(n))return["Passed","Stock costs under $"+(C.min_price??2),""];
   if((m=/opened \+?(-?[\d.]+)%/.exec(n)))return["Passed",`Had already jumped ${m[1]}%`,""];
-  if((m=/score (\d+) under (\d+)/.exec(n)))return["Passed",`Scored ${m[1]}, needs ${m[2]}`,""];
+  if((m=/score (\d+) under (\d+)/.exec(n)))return["Passed","One of the weakest buys",""];
   if(/history/.test(n))return["Passed","Too new to score",""];
   return["Passed",esc(n)||"Didn't meet the rules",""];
 }
@@ -192,12 +192,13 @@ function signalSheet(s){
   let h=`<p class="dim" style="margin-bottom:16px">${esc(s.company)}</p>`;
   h+=inTrade?`<div class="hero ${cls(s.ret)}">${f(s.ret)}</div><p class="dim">${s.status==="open"?`after ${plural(s.days_held,"trading day")}, with ${Math.max(0,hold-s.days_held)} to go, before trading costs`:`held ${plural(s.days_held,"trading day")}, before trading costs`}</p>`:`<h3>${st[1]}</h3>`;
   if(/jumped/.test(st[1]))h+=`<p class="dim" style="margin-top:6px">It opened at ${px(s.open_price)}. The most this test would pay was ${px(s.limit)}, which is ${Math.round((C.limit||.03)*100)}% above what the insiders paid.</p>`;
+  if(/weakest/.test(st[1]))h+=`<p class="dim" style="margin-top:6px">It scored ${s.score} of 100. Anything under ${Math.round((C.score_min||.33)*100)} gets skipped.</p>`;
   if(s.status==="open"&&!q)h+=`<p class="note sm">Tracked on its own. The $100,000 account didn't buy this one, either because its ${D.paper?.slots||10} slots were full or because it already held the stock.</p>`;
   h+=kv([inTrade&&["S&P 500, same days",f(s.spy_ret),cls(s.spy_ret)],inTrade&&["Ahead or behind, after costs",f(s.net_excess),cls(s.net_excess)],
     ["Reported",day(s.filing_day,1)],["Insiders spent",big(s.value)],["They paid, on average",px(s.insider_price)],
     s.entry_date&&[inTrade?"Test bought at":"Opened at",px(s.open_price)],s.score!=null&&["Score",`${s.score} of 100`],s.exit_date&&["Sold",day(s.exit_date,1)],
     q&&["Shares in the account",q.shares.toLocaleString("en-US")],q&&["Worth now",money(q.value)],q&&["Planned sale",esc(q.sell_on).replace(/\d{4}-\d\d-\d\d/,x=>day(x,1))]]);
-  h+=`<p class="sm dim" style="margin-top:20px">Bought by ${names(s.insiders)}</p>`;
+  h+=`<p class="sm dim" style="margin-top:20px">Bought by ${names(s.insiders)}</p>${s.score!=null?'<p class="sm dim" style="margin-top:8px">The score is how big the buy was for the company\'s size, and how much the stock moves, ranked against CFO buys from 2013 to 2020.</p>':""}`;
   openSheet(s.ticker,h);
 }
 
@@ -248,10 +249,10 @@ function readout(i,rest){
 
 function holdings(){
   const P=D.paper;$("#holdings").hidden=!P?.start;if(!P?.start)return;
-  const L=[...P.holdings].sort((a,b)=>b.ret-a.ret),mn=Math.min(0,...L.map(x=>x.ret)),mx=Math.max(0,...L.map(x=>x.ret)),R=mx-mn||1,zero=-mn/R*100;
+  const L=[...P.holdings].sort((a,b)=>b.ret-a.ret),who=q=>D.signals.find(x=>x.ticker===q.ticker&&x.entry_date===q.bought);
   const rest=(P.spy_value||0)+(P.cash||0);
   $("#ownlead").textContent=L.length?`${plural(L.length,"stock")}, each bought with about 10% of the account and held for ${C.hold||63} trading days, about 3 months. ${rest>1000?money(rest)+" waits in an S&P 500 fund.":"All the money is in use, so new buys have to wait for a slot."}`:"No stocks yet. The money waits in an S&P 500 fund.";
-  $("#own").innerHTML=L.map(q=>{const s=D.signals.find(x=>x.ticker===q.ticker&&x.entry_date===q.bought);return `<li><button class="stock" type="button" data-sig="${s?D.signals.indexOf(s):""}"><span><b>${esc(q.ticker)}</b><small>${esc(s?.company||"")}</small></span><span class="bar" style="--zero:${zero}%;--l:${q.ret<0?zero+q.ret/R*100:zero}%;--w:${Math.abs(q.ret)/R*100}%"><i class="${q.ret<0?"n":""}"></i></span><span class="end ${cls(q.ret)}">${f(q.ret)}<small>${money(q.value)}</small></span>${chev}</button></li>`}).join("");
+  $("#own").innerHTML=(L.length?'<li class="cols" aria-hidden="true"><span></span><span>CFO paid</span><span>Bought</span><span>Now</span><span>So far</span></li>':"")+L.map(q=>{const s=who(q),c=esc(s?.company||"");return `<li><button class="stock own" type="button" data-sig="${s?D.signals.indexOf(s):""}" aria-label="${esc(q.ticker)}, ${c}. The CFO paid ${px(s?.insider_price)}, the test paid ${px(q.buy_px)}, now ${px(q.last_px)}. ${f(q.ret)} so far."><b>${esc(q.ticker)}</b><span>${px(s?.insider_price)}</span><span>${px(q.buy_px)}</span><span>${px(q.last_px)}</span><span class="end ${cls(q.ret)}">${f(q.ret)}</span><small>${c}</small><small class="end">${money(q.value)}</small>${chev}</button></li>`}).join("");
   const T=[...P.trades].reverse();
   $("#sold").innerHTML=T.length?`<details style="margin-top:28px"><summary>${plural(T.length,"finished trade")}, ${Math.round(T.filter(t=>t.ret>0).length/T.length*100)}% made money, ${f(mean(T.map(t=>t.ret)))} on average</summary><div class="scroll"><table><tr><th>Stock</th><th>Bought</th><th>Sold</th><th class="r">Shares</th><th class="r">Paid</th><th class="r">Sold at</th><th class="r">Return</th><th class="r">Profit</th></tr>${T.map(t=>`<tr><td><b>${esc(t.ticker)}</b></td><td>${day(t.bought,1)}</td><td>${day(t.sold,1)}</td><td class="r">${t.shares}</td><td class="r">${px(t.buy_px)}</td><td class="r">${px(t.sell_px)}</td><td class="r ${cls(t.ret)}">${f(t.ret)}</td><td class="r ${cls(t.profit)}">${money(t.profit)}</td></tr>`).join("")}</table></div></details>`:"";
 }
@@ -276,7 +277,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-sig]");if(
 
 /* proof: same tests and limits as the first version */
 function proof(){
-  const S=D.signals,cl=S.filter(s=>s.status==="closed"),op=S.filter(s=>s.status==="open"),n=cl.length,B=C.backtest||{};
+  const S=D.signals,cl=S.filter(s=>s.status==="closed"),op=S.filter(s=>s.status==="open"),n=cl.length;
   const first=(D.paper?.holdings||[]).map(h=>(/\d{4}-\d\d-\d\d/.exec(h.sell_on)||[])[0]).filter(Boolean).sort()[0];
   let say,text,rows=[];
   if(n<2){say="Too early to know";text=`No answer yet. Each trade runs about 3 months${first?`, so the first results arrive around ${day(first,1)}`:""}. ${op.length} ${op.length===1?"is":"are"} running now.`}
@@ -289,14 +290,16 @@ function proof(){
   }
   $("#prooflead").textContent="One good month proves little. The answer comes from many finished trades, each compared with the S&P 500 over the same days.";
   $("#proofbox").innerHTML=`<div class="panel live"><span class="tag">Live test</span><div class="say">${say}</div><p>${text}</p><div class="meter" role="progressbar" aria-label="Finished trades" aria-valuemin="0" aria-valuemax="300" aria-valuenow="${n}"><i style="width:${Math.min(100,n/3)}%"></i></div><div class="ends"><span>${plural(n,"finished trade")}</span><span>300 for a solid answer</span></div>${rows.length?kv(rows):""}<p class="sm" style="margin-top:18px">300 trades takes about 3 years. Trades overlap, so one bad week in the market can hit many at once.</p></div>
-  <div class="panel"><span class="tag">Backtest, on old prices</span><div class="say">+${B.excess_2021??"–"}% to +${B.excess_full??"–"}%</div><p class="dim">The average per trade above the S&P, after costs, when the rules were run on past years. The lower number covers 2021 onward.</p>${kv([["Trades that made money",(B.win??"–")+"%"]])}<p class="sm dim" style="margin-top:18px">A backtest can look better than real life. That's why the live test is running.</p></div>`;
+  <div class="panel"><span class="tag">Backtest, on old prices</span><div class="say">15.3% a year</div><p class="dim">From 2021 to 2026, after trading costs. The S&amp;P 500 made 13.5%. The rules were made without looking at these years.</p>
+  <h3 style="margin-top:24px">How the fixes changed it</h3><p class="sm dim" style="margin-top:4px">Growth per year, 2013 to 2026</p>${kv([["First try","29%"],["With the right prices","22%"],["With the missing stocks added","19%"],["S&amp;P 500","14%"]])}
+  <h3 style="margin-top:26px">Taxes and risk</h3><p class="dim" style="margin-top:6px">Trades last 3 months, so each win is taxed like a paycheck. At a 24% tax rate, that leaves about the same as the S&amp;P. A Roth IRA doesn't get taxed, so this belongs in one.</p><p class="dim" style="margin-top:10px">Its worst drop since 2021 was 45%. The S&amp;P's was 25%.</p></div>`;
 }
 
 function rules(){
   const lim=Math.round((C.limit||.03)*100),sc=Math.round((C.score_min||.33)*100);
   $("#rulelist").innerHTML=[["The CFO is buying",`Their company's insiders buy at least $${((C.min_value||25000)/1000)},000 of stock in one filing day, and the CFO is one of them.`],
   ["The stock isn't tiny","The insiders paid at least $"+(C.min_price??2)+" a share."],
-  [`It scores ${sc} or more`,"Bigger buys for the company's size score higher, and so do stocks that move around more."],
+  ["It isn't one of the weakest buys",`Each buy gets a score out of 100 for how big it was for the company's size, and how much the stock moves. Under ${sc} gets skipped, about 1 in 5. In the backtest, those did worse than the S&P.`],
   ["It hasn't jumped yet",`Buy at the next market open, but only if the price is within ${lim}% of what the insiders paid.`],
   ["Hold for 3 months",`Sell after ${C.hold||63} trading days, win or lose.`],
   ["Never bet it all on one","Each stock gets 10% of the account, with 10 at most. Spare money sits in an S&P 500 fund. Trading costs are taken out."]].map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join("");

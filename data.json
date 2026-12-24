@@ -1,6 +1,68 @@
 {
  "signals": [
   {
+   "ticker": "XZO",
+   "company": "Exzeo Group, Inc.",
+   "filing_day": "2026-12-22",
+   "filing_time": "2026-12-22 16:16",
+   "insiders": "Baker Brook Armstrong, Bulku Suela, Mitchell Kevin Andrew",
+   "value": 453747,
+   "insider_price": 13.94,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.474,
+   "adv20": 1987543,
+   "mcap": 1247949184,
+   "buy_pct_of_company": 0.0364,
+   "score": 69,
+   "limit": 14.3582
+  },
+  {
+   "ticker": "JUSH",
+   "company": "Jushi Holdings Inc.",
+   "filing_day": "2026-12-22",
+   "filing_time": "2026-12-22 18:12",
+   "insiders": "Cacioppo James, Mosier Michelle O",
+   "value": 201708,
+   "insider_price": 0.26,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "IE",
+   "company": "Ivanhoe Electric Inc.",
+   "filing_day": "2026-12-22",
+   "filing_time": "2026-12-22 17:43",
+   "insiders": "Neeser Jordan",
+   "value": 66125,
+   "insider_price": 5.75,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.751,
+   "adv20": 14155887,
+   "mcap": 917853358,
+   "buy_pct_of_company": 0.0072,
+   "score": 63,
+   "limit": 5.9225
+  },
+  {
+   "ticker": "BHM",
+   "company": "Bluerock Homes Trust, Inc.",
+   "filing_day": "2026-12-22",
+   "filing_time": "2026-12-22 15:00",
+   "insiders": "Vohs Christopher J.",
+   "value": 54000,
+   "insider_price": 22.5,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.412,
+   "adv20": 30975,
+   "mcap": 92428065,
+   "buy_pct_of_company": 0.0584,
+   "score": 69,
+   "limit": 23.175
+  },
+  {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
    "filing_day": "2026-12-21",
@@ -365,11 +427,11 @@
    "limit": 2.8119,
    "entry_date": "2026-12-14",
    "open_price": 2.76,
-   "days_held": 5,
-   "ret": -13.77,
-   "spy_ret": 3.72,
-   "excess": -17.49,
-   "net_excess": -19.49
+   "days_held": 6,
+   "ret": -4.35,
+   "spy_ret": 3.32,
+   "excess": -7.67,
+   "net_excess": -9.67
   },
   {
    "ticker": "CLF",
@@ -1188,13 +1250,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-08 09:54 ET",
-   "for_day": "2026-12-08",
-   "new": 0,
-   "provisional": 1,
-   "errors": []
-  },
-  {
    "at": "2026-12-08 10:32 ET",
    "for_day": "2026-12-08",
    "new": 0,
@@ -1606,9 +1661,16 @@
    "new": 0,
    "provisional": 2,
    "errors": []
+  },
+  {
+   "at": "2026-12-23 20:32 ET",
+   "for_day": "2026-12-23",
+   "new": 4,
+   "provisional": 3,
+   "errors": []
   }
  ],
- "updated": "2026-12-22 16:30 ET",
+ "updated": "2026-12-23 20:32 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -2215,24 +2277,35 @@
  },
  "pending_filings": [
   {
-   "ticker": "BHM",
-   "company": "Bluerock Homes Trust, Inc.",
-   "filing_day": "2026-12-22",
-   "filing_time": "2026-12-22 15:00",
-   "insiders": "Vohs Christopher J.",
-   "value": 54000,
-   "insider_price": 22.5,
+   "ticker": "GLSI",
+   "company": "Greenwich Lifesciences, Inc.",
+   "filing_day": "2026-12-23",
+   "filing_time": "2026-12-23 06:05",
+   "insiders": "Hallock Kenneth",
+   "value": 999995,
+   "insider_price": 16.05,
    "status": "provisional",
    "note": "Reported today; pending nightly review"
   },
   {
-   "ticker": "XZO",
-   "company": "Exzeo Group, Inc.",
-   "filing_day": "2026-12-22",
-   "filing_time": "2026-12-22 16:16",
-   "insiders": "Baker Brook Armstrong, Bulku Suela, Mitchell Kevin Andrew",
-   "value": 453747,
-   "insider_price": 13.94,
+   "ticker": "RAVE",
+   "company": "Rave Restaurant Group, Inc.",
+   "filing_day": "2026-12-23",
+   "filing_time": "2026-12-23 18:40",
+   "insiders": "Rooney Jay",
+   "value": 112400,
+   "insider_price": 2.25,
+   "status": "provisional",
+   "note": "Reported today; pending nightly review"
+  },
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-23",
+   "filing_time": "2026-12-23 06:18",
+   "insiders": "Yang Donghao",
+   "value": 176872,
+   "insider_price": 0.13,
    "status": "provisional",
    "note": "Reported today; pending nightly review"
   }

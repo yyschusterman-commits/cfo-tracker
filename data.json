@@ -127,10 +127,10 @@
    "entry_date": "2026-12-23",
    "open_price": 6.1,
    "days_held": 1,
-   "ret": 2.46,
+   "ret": 4.54,
    "spy_ret": 1.61,
-   "excess": 0.85,
-   "net_excess": -1.15
+   "excess": 2.93,
+   "net_excess": 0.93
   },
   {
    "ticker": "YSG",
@@ -497,11 +497,11 @@
    "limit": 2.8119,
    "entry_date": "2026-12-14",
    "open_price": 2.76,
-   "days_held": 7,
+   "days_held": 8,
    "ret": -4.35,
-   "spy_ret": 4.14,
-   "excess": -8.49,
-   "net_excess": -10.49
+   "spy_ret": 4.96,
+   "excess": -9.31,
+   "net_excess": -11.31
   },
   {
    "ticker": "CLF",
@@ -1320,13 +1320,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-09 12:56 ET",
-   "for_day": "2026-12-09",
-   "new": 0,
-   "provisional": 1,
-   "errors": []
-  },
-  {
    "at": "2026-12-09 13:57 ET",
    "for_day": "2026-12-09",
    "new": 0,
@@ -1738,9 +1731,16 @@
    "new": 0,
    "provisional": 0,
    "errors": []
+  },
+  {
+   "at": "2026-12-25 06:04 ET",
+   "for_day": "2026-12-25",
+   "new": 0,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-24 16:19 ET",
+ "updated": "2026-12-25 06:04 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,

@@ -508,11 +508,11 @@
    "limit": 2.8119,
    "entry_date": "2026-12-14",
    "open_price": 2.76,
-   "days_held": 9,
+   "days_held": 10,
    "ret": -3.99,
-   "spy_ret": 4.73,
-   "excess": -8.71,
-   "net_excess": -10.71
+   "spy_ret": 4.4,
+   "excess": -8.38,
+   "net_excess": -10.38
   },
   {
    "ticker": "CLF",
@@ -1331,13 +1331,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-12 13:55 ET",
-   "for_day": "2026-12-12",
-   "new": 0,
-   "provisional": 0,
-   "errors": []
-  },
-  {
    "at": "2026-12-12 14:41 ET",
    "for_day": "2026-12-12",
    "new": 0,
@@ -1749,9 +1742,16 @@
    "new": 0,
    "provisional": 0,
    "errors": []
+  },
+  {
+   "at": "2026-12-30 06:15 ET",
+   "for_day": "2026-12-30",
+   "new": 0,
+   "provisional": 1,
+   "errors": []
   }
  ],
- "updated": "2026-12-29 17:14 ET",
+ "updated": "2026-12-30 06:15 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -2410,5 +2410,17 @@
    }
   ]
  },
- "pending_filings": []
+ "pending_filings": [
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-30",
+   "filing_time": "2026-12-30 06:10",
+   "insiders": "Yang Donghao",
+   "value": 184645,
+   "insider_price": 0.13,
+   "status": "provisional",
+   "note": "Reported today; pending nightly review"
+  }
+ ]
 }

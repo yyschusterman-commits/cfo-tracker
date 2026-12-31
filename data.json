@@ -3,6 +3,34 @@
   {
    "ticker": "YSG",
    "company": "Yatsen Holding Ltd",
+   "filing_day": "2026-12-30",
+   "filing_time": "2026-12-30 06:10",
+   "insiders": "Yang Donghao",
+   "value": 184645,
+   "insider_price": 0.13,
+   "status": "skipped",
+   "note": "price under $2"
+  },
+  {
+   "ticker": "VTS",
+   "company": "Vitesse Energy, Inc.",
+   "filing_day": "2026-12-30",
+   "filing_time": "2026-12-30 16:09",
+   "insiders": "Henderson James P",
+   "value": 131700,
+   "insider_price": 13.17,
+   "status": "waiting",
+   "note": "",
+   "vol60": 0.401,
+   "adv20": 8157498,
+   "mcap": 554874687,
+   "buy_pct_of_company": 0.0237,
+   "score": 59,
+   "limit": 13.5651
+  },
+  {
+   "ticker": "YSG",
+   "company": "Yatsen Holding Ltd",
    "filing_day": "2026-12-28",
    "filing_time": "2026-12-28 06:02",
    "insiders": "Yang Donghao",
@@ -1331,13 +1359,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-15 10:28 ET",
-   "for_day": "2026-12-15",
-   "new": 0,
-   "provisional": 1,
-   "errors": []
-  },
-  {
    "at": "2026-12-15 18:48 ET",
    "for_day": "2026-12-15",
    "new": 0,
@@ -1749,9 +1770,16 @@
    "new": 0,
    "provisional": 2,
    "errors": []
+  },
+  {
+   "at": "2026-12-31 06:34 ET",
+   "for_day": "2026-12-31",
+   "new": 2,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-30 17:10 ET",
+ "updated": "2026-12-31 06:34 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -2416,28 +2444,5 @@
    }
   ]
  },
- "pending_filings": [
-  {
-   "ticker": "VTS",
-   "company": "Vitesse Energy, Inc.",
-   "filing_day": "2026-12-30",
-   "filing_time": "2026-12-30 16:09",
-   "insiders": "Henderson James P",
-   "value": 131700,
-   "insider_price": 13.17,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  },
-  {
-   "ticker": "YSG",
-   "company": "Yatsen Holding Ltd",
-   "filing_day": "2026-12-30",
-   "filing_time": "2026-12-30 06:10",
-   "insiders": "Yang Donghao",
-   "value": 184645,
-   "insider_price": 0.13,
-   "status": "provisional",
-   "note": "Reported today; pending nightly review"
-  }
- ]
+ "pending_filings": []
 }

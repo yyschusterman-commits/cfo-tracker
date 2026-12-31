@@ -31,7 +31,7 @@
    "open_price": 13.45,
    "days_held": 0,
    "ret": -1.26,
-   "spy_ret": -0.68,
+   "spy_ret": -0.67,
    "excess": -0.59,
    "net_excess": -1.69
   },
@@ -96,7 +96,7 @@
    "open_price": 15.97,
    "days_held": 4,
    "ret": -3.19,
-   "spy_ret": -1.8,
+   "spy_ret": -1.79,
    "excess": -1.4,
    "net_excess": -2.5
   },
@@ -151,8 +151,8 @@
    "days_held": 5,
    "ret": 8.83,
    "spy_ret": -0.7,
-   "excess": 9.54,
-   "net_excess": 8.44
+   "excess": 9.53,
+   "net_excess": 8.43
   },
   {
    "ticker": "BHM",
@@ -302,9 +302,9 @@
    "open_price": 3.99,
    "days_held": 9,
    "ret": -3.75,
-   "spy_ret": 2.95,
-   "excess": -6.7,
-   "net_excess": -7.4
+   "spy_ret": 2.96,
+   "excess": -6.71,
+   "net_excess": -7.41
   },
   {
    "ticker": "DLHC",
@@ -356,9 +356,9 @@
    "open_price": 42.28,
    "days_held": 9,
    "ret": 4.21,
-   "spy_ret": 2.95,
-   "excess": 1.26,
-   "net_excess": 0.56
+   "spy_ret": 2.96,
+   "excess": 1.25,
+   "net_excess": 0.55
   },
   {
    "ticker": "YSG",
@@ -422,8 +422,8 @@
    "days_held": 10,
    "ret": 11.52,
    "spy_ret": 4.89,
-   "excess": 6.63,
-   "net_excess": 5.53
+   "excess": 6.62,
+   "net_excess": 5.52
   },
   {
    "ticker": "LOVE",
@@ -546,8 +546,8 @@
    "days_held": 12,
    "ret": -13.04,
    "spy_ret": 2.57,
-   "excess": -15.61,
-   "net_excess": -17.61
+   "excess": -15.62,
+   "net_excess": -17.62
   },
   {
    "ticker": "CLF",
@@ -700,8 +700,8 @@
    "days_held": 16,
    "ret": -1.08,
    "spy_ret": 0.41,
-   "excess": -1.48,
-   "net_excess": -3.48
+   "excess": -1.49,
+   "net_excess": -3.49
   },
   {
    "ticker": "YSG",
@@ -951,8 +951,8 @@
    "days_held": 24,
    "ret": -3.98,
    "spy_ret": 3.21,
-   "excess": -7.18,
-   "net_excess": -8.28
+   "excess": -7.19,
+   "net_excess": -8.29
   },
   {
    "ticker": "FLYX",
@@ -1083,8 +1083,8 @@
    "days_held": 25,
    "ret": 55.66,
    "spy_ret": 1.48,
-   "excess": 54.18,
-   "net_excess": 53.08
+   "excess": 54.17,
+   "net_excess": 53.07
   },
   {
    "ticker": "FLG",
@@ -1258,8 +1258,8 @@
    "days_held": 29,
    "ret": 21.2,
    "spy_ret": -1.04,
-   "excess": 22.24,
-   "net_excess": 21.54
+   "excess": 22.23,
+   "net_excess": 21.53
   },
   {
    "ticker": "ATEC",
@@ -1282,8 +1282,8 @@
    "days_held": 29,
    "ret": 11.21,
    "spy_ret": -1.04,
-   "excess": 12.25,
-   "net_excess": 11.55
+   "excess": 12.24,
+   "net_excess": 11.54
   },
   {
    "ticker": "REI",
@@ -1365,13 +1365,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-12-16 10:26 ET",
-   "for_day": "2026-12-16",
-   "new": 0,
-   "provisional": 1,
-   "errors": []
-  },
   {
    "at": "2026-12-16 10:58 ET",
    "for_day": "2026-12-16",
@@ -1784,9 +1777,16 @@
    "new": 0,
    "provisional": 0,
    "errors": []
+  },
+  {
+   "at": "2026-12-31 16:53 ET",
+   "for_day": "2026-12-31",
+   "new": 0,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2026-12-31 16:27 ET",
+ "updated": "2026-12-31 16:53 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
@@ -1794,7 +1794,7 @@
   "intraday": false,
   "value": 100012.27,
   "ret": 0.01,
-  "sp_value": 98286.6,
+  "sp_value": 98290.67,
   "sp_ret": -1.71,
   "cash": 186.3,
   "spy_shares": 0,
@@ -2462,7 +2462,7 @@
    {
     "date": "2026-12-31",
     "value": 100012.27,
-    "sp": 98286.6,
+    "sp": 98290.67,
     "in_stocks": 99.8
    }
   ]

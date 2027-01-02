@@ -1366,13 +1366,6 @@
  ],
  "runs": [
   {
-   "at": "2026-12-17 14:50 ET",
-   "for_day": "2026-12-17",
-   "new": 0,
-   "provisional": 2,
-   "errors": []
-  },
-  {
    "at": "2026-12-17 15:36 ET",
    "for_day": "2026-12-17",
    "new": 0,
@@ -1786,9 +1779,16 @@
    "errors": [
     "scrape: OpenInsider scrape failed"
    ]
+  },
+  {
+   "at": "2027-01-02 05:49 ET",
+   "for_day": "2027-01-02",
+   "new": 0,
+   "provisional": 0,
+   "errors": []
   }
  ],
- "updated": "2027-01-01 21:00 ET",
+ "updated": "2027-01-02 05:49 ET",
  "paper": {
   "start": "2026-11-17",
   "start_value": 100000.0,
